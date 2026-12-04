@@ -1,4 +1,5 @@
 # GitHub + Copilot（需排在 microsoft.list 之前：copilot.microsoft.com、sydney.bing.com 也匹配 Microsoft）
+# 大流量下载已拆到 github-download.list，须排在本列表之前
 # GitHub
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.io
@@ -6,7 +7,6 @@ DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubapp.com
-DOMAIN-SUFFIX,ghcr.io
 # GitHub Copilot
 DOMAIN-SUFFIX,githubcopilot.com
 # Microsoft Copilot

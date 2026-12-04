@@ -1,0 +1,7 @@
+# GitHub 下载（Release / 克隆压缩包 / LFS / 容器镜像；须排在 github.list 之前）
+# 不含 raw.githubusercontent.com（小文件和配置拉取仍走 GitHub 组）
+DOMAIN-SUFFIX,codeload.github.com
+DOMAIN-SUFFIX,github-releases.githubusercontent.com
+DOMAIN-SUFFIX,release-assets.githubusercontent.com
+DOMAIN-SUFFIX,objects.githubusercontent.com
+DOMAIN-SUFFIX,ghcr.io

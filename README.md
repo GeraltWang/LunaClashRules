@@ -20,19 +20,20 @@
 | 10 | `rules/x.list` | X/Twitter、SpaceX、Starlink、Tesla | X |
 | 11 | `rules/youtube.list` | YouTube（须在 google 前） | YouTube |
 | 12 | `rules/google.list` | Google / Gemini | Google |
-| 13 | `rules/github.list` | GitHub + Copilot（须在 microsoft 前） | GitHub |
-| 14 | `rules/apple.list` | Apple / iCloud | Apple（默认直连） |
-| 15 | `rules/microsoft.list` | Microsoft / Office / Xbox | Microsoft（默认直连） |
-| 16 | `rules/crypto.list` | 交易所、钱包、资讯 | Crypto |
-| 17 | `rules/netflix.list` | Netflix | Netflix |
-| 18 | `rules/disney.list` | Disney+ | Disney+ |
-| 19 | `rules/hbo.list` | HBO Max | HBO |
-| 20 | `rules/primevideo.list` | Prime Video | Prime Video |
-| 21 | `rules/payment.list` | PayPal / Stripe / Wise 等 | Payment |
-| 22 | `rules/telegram.list` | Telegram | Telegram |
-| 23 | `rules/discord.list` | Discord | Discord |
-| 24 | `rules/meta.list` | Meta 全家：Muse / Meta AI、Facebook、Instagram、Threads、WhatsApp、Quest（须在 proxy 前） | Meta |
-| 25 | `rules/proxy.list` | 其他必须代理（Hugging Face、Kaggle、BrowserLeaks） | 默认代理 |
+| 13 | `rules/github-download.list` | GitHub 下载（Release、克隆压缩包、LFS、ghcr.io；须在 github 前） | GitHub 下载 |
+| 14 | `rules/github.list` | GitHub + Copilot（须在 microsoft 前） | GitHub |
+| 15 | `rules/apple.list` | Apple / iCloud | Apple（默认直连） |
+| 16 | `rules/microsoft.list` | Microsoft / Office / Xbox | Microsoft（默认直连） |
+| 17 | `rules/crypto.list` | 交易所、钱包、资讯 | Crypto |
+| 18 | `rules/netflix.list` | Netflix | Netflix |
+| 19 | `rules/disney.list` | Disney+ | Disney+ |
+| 20 | `rules/hbo.list` | HBO Max | HBO |
+| 21 | `rules/primevideo.list` | Prime Video | Prime Video |
+| 22 | `rules/payment.list` | PayPal / Stripe / Wise 等 | Payment |
+| 23 | `rules/telegram.list` | Telegram | Telegram |
+| 24 | `rules/discord.list` | Discord | Discord |
+| 25 | `rules/meta.list` | Meta 全家：Muse / Meta AI、Facebook、Instagram、Threads、WhatsApp、Quest（须在 proxy 前） | Meta |
+| 26 | `rules/proxy.list` | 其他必须代理（Hugging Face、Kaggle、BrowserLeaks） | 默认代理 |
 
 之后可接 MetaCubeX geosite 兜底（google、youtube、netflix、disney、hbo、primevideo、category-cryptocurrency、apple、microsoft、meta），用本地 `geosite.dat`，不额外挂远程规则集。
 
